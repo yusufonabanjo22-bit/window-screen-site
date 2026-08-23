@@ -1,0 +1,47 @@
+:root {
+--color-mob:red;
+--color-tab:blue;
+--color-desk:green;
+--color-laptop:yellow;
+}
+    
+/* mobile-570px,tab-768px,laptop,992px,desk-1220px */
+
+@media screen and (min-width:576px){
+    .container{
+        background-color:var(--color-mob);
+    }
+}
+
+@@media screen and (min-width:768px) {
+    .container {
+        background-color: var(--color-tab);
+    }
+}
+
+@media screen and (min-width:992px) {
+    .container {
+        background-color: var(--color-laptop);
+    }
+}
+@media screen and (min-width:1220px) {
+    .container {
+        background-color: var(--color-desk);
+    }
+}
+
+.container{
+    display:grid;
+    height:100vh;
+
+}
+
+.text{
+    font-size:30px;
+}
+
+
+
+
+
+
